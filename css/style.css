@@ -78,7 +78,17 @@ body {
 }
 
 .operating-info-item:last-child {
-  font-size: 14px;
+  /*изменяем размер шрифта*/
+  font-size: 8px;
+
+  /*поднимаем буквы в верхний регистр*/
+  text-transform: uppercase;
+
+  /*добавляем подчеркивание*/
+  text-decoration: underline;
+
+  /*изменяем цвет букв*/
+  color: #363636;
 }
 
 .header-content {
@@ -107,9 +117,19 @@ body {
 
 .contact-us-button {
   display: flex;
-  margin: 0 auto;
+  /* поменяем внешние отступы*/
+  margin: 20px auto;
   border: 1px solid #000000;
   border-radius: 15px;
+
+  /* добавляем внутрениие отступы*/
+  padding: 5px 20px;
+
+  /*устаанвливаем прозрачный фон*/
+  background-color: transparent;
+  
+  /*задаем курсор при наведении */
+  cursor: pointer;
 }
 
 .modal {
